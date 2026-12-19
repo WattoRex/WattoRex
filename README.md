@@ -75,6 +75,17 @@ I care about the web platform itself: the DOM, browser APIs, performance, and th
 
 </div>
 
+## Hytale Mods
+
+<div align="center">
+
+| Project | Description | Status |
+|---|---|---|
+| **[SurvivalNeeds](https://github.com/WattoRex/Hytale-SurvivalNeeds-Mods)** | Hunger and thirst bars that other mods can extend. | ✅ Published |
+| **[Hearthfield]()** | Farming and food mod: grow crops, cook meals. | 🔨 Building |
+
+</div>
+
 ---
 
 🟢 Currently building out the Líonra ecosystem, feedback always welcome
