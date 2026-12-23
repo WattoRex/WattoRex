@@ -9,7 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-WattoRex-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/líonra/)
 [![npm](https://img.shields.io/badge/npm-WattoRex-CB3837?style=flat&logo=npm)](https://www.npmjs.com/~wattorex?activeTab=packages)
 
-![Languages](https://www.github-card.xn--lonra-zsa.com/languages/WattoRex?theme=nord&private=true&archived=true&exclude_langs=Hack&show_repo_count=true)
+![Most Used Languages](https://www.github-card.xn--lonra-zsa.com/languages/WattoRex?theme=nord&archived=true&exclude_langs=Hack&show_repo_count=true)
 
 </div>
 
